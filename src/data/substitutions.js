@@ -32,4 +32,60 @@ export const substitutions = {
       { name: "Just skip it", how: "Add peanuts or sev on top for crunch." },
     ],
   },
+    peanuts: {
+    name: "Roasted peanuts",
+    icon: "🥜",
+    swaps: [
+      { name: "Roasted chana", how: "Same amount, a bit less crunchy." },
+      { name: "Puffed rice (murmura)", how: "Add right before eating so it stays crisp." },
+    ],
+  },
+  onion: {
+    name: "Onion",
+    icon: "🧅",
+    swaps: [
+      { name: "Spring onion", how: "Chop the white and green parts." },
+      { name: "Cucumber", how: "Finely diced, for crunch without the bite." },
+    ],
+  },
+  tomato: {
+    name: "Tomato",
+    icon: "🍅",
+    swaps: [
+      { name: "Cucumber", how: "Diced, and drain the extra water." },
+      { name: "Boiled potato", how: "Small cubes, makes it more filling." },
+    ],
+  },
+  "green-chilli": {
+    name: "Green chilli",
+    icon: "🌶️",
+    swaps: [
+      { name: "Red chilli powder", how: "Just a pinch, mix well." },
+      { name: "Black pepper", how: "A pinch for gentle heat." },
+      { name: "Skip it", how: "The chaat masala already has some kick." },
+    ],
+  },
+  coriander: {
+    name: "Coriander leaves",
+    icon: "🌿",
+    swaps: [
+      { name: "Spring onion greens", how: "Chop finely and sprinkle on top." },
+      { name: "Skip it", how: "It's only a garnish." },
+    ],
+  },
+  lemon: {
+    name: "Lemon",
+    icon: "🍋",
+    swaps: [
+      { name: "Amchur (dry mango powder)", how: "Half a teaspoon for the sour taste." },
+      { name: "A few drops of vinegar", how: "Start with 3-4 drops and taste." },
+    ],
+  },
+  "chaat-masala": {
+    name: "Chaat masala",
+    icon: "🧂",
+    swaps: [
+      { name: "Salt + black pepper + cumin powder", how: "A pinch of each, add amchur if you have it." },
+    ],
+  },
 };

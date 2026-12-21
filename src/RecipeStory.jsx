@@ -13,7 +13,7 @@ function getTextColor(hex) {
   return brightness > 135 ? "#2B180A" : "#FFF6E5";
 }
 
-export default function RecipeStory({ recipe }) {
+export default function RecipeStory({ recipe, onBack }) {
   const [i, setI] = useState(0);
   const stages = recipe.stages;
   const stage = stages[i];
@@ -56,6 +56,7 @@ export default function RecipeStory({ recipe }) {
             exit={{ opacity: 0, y: -16 }}
             transition={{ duration: 0.35, ease: "easeOut" }}
           >
+             <button className="back" onClick={onBack}>← All recipes</button>
             {stage.title}
           </motion.h1>
         </AnimatePresence>
