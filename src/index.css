@@ -179,3 +179,28 @@ body {
   width: 30px;
   opacity: 1;
 }
+.ingredients { margin: 12px 0; max-width: 360px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.chip {
+  background: transparent;
+  color: inherit;
+  border: 2px solid currentColor;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.chip.active { background: rgba(255, 255, 255, 0.25); }
+.swap-panel {
+  margin-top: 12px;
+  padding: 14px 16px;
+  text-align: left;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(6px);
+}
+.swap-panel h3 { margin: 0 0 8px; font-size: 15px; }
+.swap-panel ul { list-style: none; margin: 0; padding: 0; }
+.swap-panel li { display: flex; flex-direction: column; margin-bottom: 8px; font-size: 14px; }
+.swap-panel li span { opacity: 0.85; }

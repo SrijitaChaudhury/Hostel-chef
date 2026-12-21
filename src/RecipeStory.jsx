@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Ingredients from "./Ingredients";
 
 // Picks dark or light text automatically based on background brightness
 function getTextColor(hex) {
@@ -85,6 +86,7 @@ export default function RecipeStory({ recipe }) {
           >
             {stage.text}
           </motion.p>
+          <Ingredients key={i} items={stage.ingredients} />
         </AnimatePresence>
       </main>
 
