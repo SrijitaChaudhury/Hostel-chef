@@ -17,7 +17,7 @@ export default function Home({ onOpen }) {
             <motion.button
               key={r.id}
               className="card"
-              style={{ backgroundColor: last.bg }}
+              style={{ backgroundColor: r.cardBg || last.bg }}
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1 * k, duration: 0.5 }}

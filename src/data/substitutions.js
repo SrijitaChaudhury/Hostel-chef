@@ -88,4 +88,73 @@ export const substitutions = {
       { name: "Salt + black pepper + cumin powder", how: "A pinch of each, add amchur if you have it." },
     ],
   },
+    oats: {
+    name: "Instant oatmeal packet",
+    icon: "🥣",
+    swaps: [
+      { name: "Plain quick oats + sugar or honey", how: "Half a cup of oats, a pinch of salt and a spoon of sweetener." },
+      { name: "Muesli", how: "Let it sit a few minutes longer in the hot water so it softens." },
+    ],
+  },
+  "hot-water": {
+    name: "Hot water",
+    icon: "💧",
+    swaps: [
+      { name: "Warm milk", how: "Gives a creamier bowl. Warm it in a pan, not in the kettle." },
+    ],
+  },
+  fruit: {
+    name: "Fruit",
+    icon: "🍌",
+    swaps: [
+      { name: "Banana slices", how: "Cheap, easy to find, and naturally sweet." },
+      { name: "Chopped apple", how: "Add a pinch of cinnamon if you have it." },
+      { name: "Raisins or dates", how: "No cutting needed, great when fresh fruit is expensive." },
+    ],
+  },
+  yoghurt: {
+    name: "Yoghurt",
+    icon: "🥛",
+    swaps: [
+      { name: "Curd (dahi)", how: "A little sour, so add a spoon of sugar or honey." },
+      { name: "A splash of cold milk", how: "Cools the bowl and makes it creamier." },
+      { name: "A spoon of peanut butter", how: "Stir it in for a richer, more filling bowl." },
+    ],
+  },
+    bread: {
+    name: "Bread",
+    icon: "🍞",
+    swaps: [
+      { name: "Pav or burger buns", how: "Slice them open and fill the same way." },
+      { name: "Roti or tortilla wrap", how: "Roll everything up and tuck in the ends." },
+      { name: "Multigrain or brown bread", how: "Same method, a bit more filling." },
+    ],
+  },
+  spread: {
+    name: "Butter or spread",
+    icon: "🧈",
+    swaps: [
+      { name: "Mayonnaise", how: "A thin layer is enough." },
+      { name: "Green chutney", how: "Spread it thin for a spicy kick." },
+      { name: "Tomato ketchup", how: "Works as a quick sweet and tangy spread." },
+    ],
+  },
+  cheese: {
+    name: "Cheese",
+    icon: "🧀",
+    swaps: [
+      { name: "Paneer slices", how: "Sprinkle a little salt and pepper on them." },
+      { name: "Boiled egg slices", how: "Add salt and pepper." },
+      { name: "Mashed boiled potato", how: "Mix in salt and chilli powder, then spread it." },
+    ],
+  },
+  cucumber: {
+    name: "Cucumber",
+    icon: "🥒",
+    swaps: [
+      { name: "Boiled beetroot slices", how: "Adds colour and sweetness." },
+      { name: "Shredded cabbage", how: "Gives a similar crunch." },
+      { name: "Grated carrot", how: "Sweet and crunchy." },
+    ],
+  },
 };
