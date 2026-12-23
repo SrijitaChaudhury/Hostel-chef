@@ -193,4 +193,30 @@ export const substitutions = {
       { name: "Chaat masala", how: "Gives a tangy kick, so add a little first." },
     ],
   },
+    lettuce: {
+    name: "Lettuce",
+    icon: "🥬",
+    swaps: [
+      { name: "Shredded cabbage", how: "Cheaper and crunchier, slice it thin." },
+      { name: "Raw spinach leaves", how: "Wash well and tear them into bite-size pieces." },
+      { name: "Grated carrot", how: "Sweet and crunchy, no cutting needed." },
+    ],
+  },
+  paneer: {
+    name: "Paneer",
+    icon: "🧀",
+    swaps: [
+      { name: "Boiled chickpeas (chana)", how: "Drain well, adds protein and keeps you full." },
+      { name: "Boiled egg, chopped", how: "Add a pinch of salt and pepper on it." },
+      { name: "Cheese cubes", how: "Cut the same size as the paneer." },
+    ],
+  },
+  "salt-pepper": {
+    name: "Salt and pepper",
+    icon: "🧂",
+    swaps: [
+      { name: "Black salt (kala namak)", how: "Use a small pinch, it gives a tangy, chaat-like taste." },
+      { name: "Red chilli powder", how: "A tiny pinch in place of pepper." },
+    ],
+  },
 };

@@ -22,6 +22,11 @@ import m2 from "../assets/instant-mash/2.png";
 import m3 from "../assets/instant-mash/3.png";
 import m4 from "../assets/instant-mash/4.png";
 import m5 from "../assets/instant-mash/5.png";
+import g1 from "../assets/garden-salad/1.png";
+import g2 from "../assets/garden-salad/2.png";
+import g3 from "../assets/garden-salad/3.png";
+import g4 from "../assets/garden-salad/4.png";
+import g5 from "../assets/garden-salad/5.png";
 
 export const recipes = [
   {
@@ -89,6 +94,20 @@ equipment: "Just a bowl",
       { title: "Load up", text: "Drain the canned veg and beans, then stir them into the hot mash.", image: m3, bg: "#A8C77A", ingredients: ["canned-veg", "beans"] },
       { title: "Season", text: "Sprinkle in the vegetable seasoning and mix it through.", image: m4, bg: "#D98B4E", ingredients: ["seasoning"] },
       { title: "Ready", text: "Give it a final stir and eat while it's hot.", image: m5, bg: "#F4E3B5" },
+    ],
+  },
+    {
+    id: "garden-salad",
+    name: "Desi Garden Salad",
+    tagline: "Raw veggies, paneer and a squeeze of lemon.",
+    time: "10 min",
+    equipment: "Container + knife",
+    stages: [
+      { title: "Chop", text: "Roughly chop lettuce or cabbage, cucumber, tomato and onion into your container.", image: g1, bg: "#CFE3A8", ingredients: ["lettuce", "cucumber", "tomato", "onion"] },
+      { title: "Paneer", text: "Add a handful of fresh paneer cubes, ideally packaged and kept chilled.", image: g2, bg: "#F3E6C4", ingredients: ["paneer"] },
+      { title: "Season", text: "Add a pinch of salt, pepper and chaat masala.", image: g3, bg: "#E8A04A", ingredients: ["salt-pepper", "chaat-masala"] },
+      { title: "Squeeze", text: "Squeeze in half a lemon and add some chopped coriander.", image: g4, bg: "#E4D84F", ingredients: ["lemon", "coriander"] },
+      { title: "Shake", text: "Close the lid and shake well. Eat it fresh, or within a few hours if you pack it.", image: g5, bg: "#E2735F" },
     ],
   },
 ];

@@ -214,5 +214,5 @@ body {
 .card h2 { font-family: "Anton", sans-serif; font-size: 28px; margin: 12px 0 4px; font-weight: 400; }
 .card p { margin: 0 0 8px; font-size: 14px; }
 .meta { font-size: 13px; font-weight: 600; opacity: 0.8; }
-.back { position: absolute; top: 20px; left: 20px; background: transparent; color: inherit; border: 2px solid currentColor; border-radius: 999px; padding: 6px 14px; font-weight: 600; cursor: pointer; }
-.story { position: relative; }
+.back { position: absolute; top: 8px; left: 20px; background: transparent; color: inherit; border: 2px solid currentColor; border-radius: 999px; padding: 6px 14px; font-weight: 600; cursor: pointer; }
+.story { position: relative; padding-top: 56px; }
