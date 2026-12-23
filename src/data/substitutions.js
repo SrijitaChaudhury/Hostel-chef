@@ -157,4 +157,40 @@ export const substitutions = {
       { name: "Grated carrot", how: "Sweet and crunchy." },
     ],
   },
+      potato: {
+    name: "Potatoes",
+    icon: "🥔",
+    swaps: [
+      { name: "Instant mash powder", how: "If you find it, just add hot water and stir. No boiling needed." },
+      { name: "Sweet potato", how: "Boil the same way, it comes out sweeter and softer." },
+      { name: "Warm cooked rice", how: "A soft base that works the same with the veg and beans." },
+    ],
+  },
+  "canned-veg": {
+    name: "Canned vegetables",
+    icon: "🥫",
+    swaps: [
+      { name: "Frozen peas or sweetcorn", how: "Cover with hot water for a minute, then drain." },
+      { name: "Finely diced carrot or capsicum", how: "Stays crunchy, so cut it small." },
+      { name: "Leftover cooked veg from the mess", how: "Stir it in while the mash is still hot." },
+    ],
+  },
+  beans: {
+    name: "Beans or chickpeas",
+    icon: "🫘",
+    swaps: [
+      { name: "Boiled chana or rajma", how: "Drain well so the mash doesn't get watery." },
+      { name: "Chopped boiled egg", how: "Add salt and pepper." },
+      { name: "Paneer or tofu cubes", how: "Cut small so they warm through in the hot mash." },
+    ],
+  },
+  seasoning: {
+    name: "Vegetable seasoning",
+    icon: "🧂",
+    swaps: [
+      { name: "Salt + black pepper + garam masala", how: "A pinch of each, taste as you go." },
+      { name: "Stock cube", how: "Crumble it into the hot water before you stir." },
+      { name: "Chaat masala", how: "Gives a tangy kick, so add a little first." },
+    ],
+  },
 };

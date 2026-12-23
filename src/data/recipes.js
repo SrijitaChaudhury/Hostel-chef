@@ -17,6 +17,11 @@ import w2 from "../assets/sandwich/2.jpeg";
 import w3 from "../assets/sandwich/3.jpeg";
 import w4 from "../assets/sandwich/4.jpeg";
 import w5 from "../assets/sandwich/5.jpeg";
+import m1 from "../assets/instant-mash/1.png";
+import m2 from "../assets/instant-mash/2.png";
+import m3 from "../assets/instant-mash/3.png";
+import m4 from "../assets/instant-mash/4.png";
+import m5 from "../assets/instant-mash/5.png";
 
 export const recipes = [
   {
@@ -70,6 +75,20 @@ equipment: "Just a bowl",
       { title: "Cheese", text: "Add a slice of cheese. Putting it next to the bread keeps veggies from making it soggy.", image: w3, bg: "#F2A93B", ingredients: ["cheese"] },
       { title: "Veggies", text: "Layer on sliced cucumber, tomato and onion. Pat the tomato dry first.", image: w4, bg: "#8FBF6A", ingredients: ["cucumber", "tomato", "onion"] },
       { title: "Ready", text: "Close it, cut it in half, and eat it fresh or wrap it in foil or paper to carry.", image: w5, bg: "#D9825B" },
+    ],
+  },
+      {
+    id: "instant-mash",
+    name: "Mash, Beans & Veg",
+    tagline: "Cheap, filling and made from potatoes.",
+    time: "25 min",
+    equipment: "Induction + pan",
+    stages: [
+      { title: "Boil", text: "Chop potatoes into chunks and boil them in a pan until soft, about 15 minutes.", image: m1, bg: "#E9DCC3", ingredients: ["potato"] },
+      { title: "Mash", text: "Drain the water, add a little butter and salt, then mash with a fork until smooth.", image: m2, bg: "#F0C987" },
+      { title: "Load up", text: "Drain the canned veg and beans, then stir them into the hot mash.", image: m3, bg: "#A8C77A", ingredients: ["canned-veg", "beans"] },
+      { title: "Season", text: "Sprinkle in the vegetable seasoning and mix it through.", image: m4, bg: "#D98B4E", ingredients: ["seasoning"] },
+      { title: "Ready", text: "Give it a final stir and eat while it's hot.", image: m5, bg: "#F4E3B5" },
     ],
   },
 ];
