@@ -219,4 +219,64 @@ export const substitutions = {
       { name: "Red chilli powder", how: "A tiny pinch in place of pepper." },
     ],
   },
+    oil: {
+    name: "Cooking oil",
+    icon: "🫒",
+    swaps: [
+      { name: "Any cooking oil", how: "Sunflower or mustard oil works. Olive oil isn't needed." },
+      { name: "Butter or ghee", how: "Use a little less, and watch the heat so it doesn't burn." },
+    ],
+  },
+  "soy-sauce": {
+    name: "Soy sauce",
+    icon: "🍶",
+    swaps: [
+      { name: "Salt + a few drops of vinegar", how: "A pinch of salt plus 3-4 drops, then taste." },
+      { name: "Tomato ketchup + salt", how: "A spoonful of ketchup and a pinch of salt for an Indo-Chinese taste." },
+      { name: "Chilli sauce + salt", how: "Start with a teaspoon, it's spicy." },
+    ],
+  },
+  garlic: {
+    name: "Garlic",
+    icon: "🧄",
+    swaps: [
+      { name: "Garlic paste", how: "Half a teaspoon per clove." },
+      { name: "Ginger, grated", how: "A small piece gives a similar sharp flavour." },
+      { name: "Garlic powder", how: "A pinch, added with the sauce." },
+    ],
+  },
+  capsicum: {
+    name: "Red bell pepper",
+    icon: "🫑",
+    swaps: [
+      { name: "Green capsicum", how: "Cheaper and easier to find, a little more bitter." },
+      { name: "Carrot sticks", how: "Slice thin so they cook as fast as the rest." },
+    ],
+  },
+  zucchini: {
+    name: "Zucchini",
+    icon: "🥒",
+    swaps: [
+      { name: "French beans", how: "Cut into short pieces and cook a minute longer." },
+      { name: "Cabbage chunks", how: "Cook until just soft." },
+      { name: "Baby corn", how: "Halve it lengthwise." },
+    ],
+  },
+  broccoli: {
+    name: "Broccoli",
+    icon: "🥦",
+    swaps: [
+      { name: "Cauliflower florets", how: "Cut small and cook a minute longer." },
+      { name: "Cabbage", how: "Add it last so it stays crunchy." },
+      { name: "Sliced mushrooms", how: "Cook until the water dries out." },
+    ],
+  },
+  rice: {
+    name: "Cooked rice",
+    icon: "🍚",
+    swaps: [
+      { name: "Boiled noodles", how: "Toss them in the pan with the veg for a hakka-style dish." },
+      { name: "Roti or paratha", how: "Roll the veg up inside it." },
+    ],
+  },
 };

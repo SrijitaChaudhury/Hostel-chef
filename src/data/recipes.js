@@ -27,6 +27,11 @@ import g2 from "../assets/garden-salad/2.png";
 import g3 from "../assets/garden-salad/3.png";
 import g4 from "../assets/garden-salad/4.png";
 import g5 from "../assets/garden-salad/5.png";
+import f1 from "../assets/veggie-stir-fry/1.png";
+import f2 from "../assets/veggie-stir-fry/2.png";
+import f3 from "../assets/veggie-stir-fry/3.png";
+import f4 from "../assets/veggie-stir-fry/4.png";
+import f5 from "../assets/veggie-stir-fry/5.png";
 
 export const recipes = [
   {
@@ -108,6 +113,20 @@ equipment: "Just a bowl",
       { title: "Season", text: "Add a pinch of salt, pepper and chaat masala.", image: g3, bg: "#E8A04A", ingredients: ["salt-pepper", "chaat-masala"] },
       { title: "Squeeze", text: "Squeeze in half a lemon and add some chopped coriander.", image: g4, bg: "#E4D84F", ingredients: ["lemon", "coriander"] },
       { title: "Shake", text: "Close the lid and shake well. Eat it fresh, or within a few hours if you pack it.", image: g5, bg: "#E2735F" },
+    ],
+  },
+    {
+    id: "veggie-stir-fry",
+    name: "Veggie Stir-Fry",
+    tagline: "Fast, flexible and not heavy.",
+    time: "15 min",
+    equipment: "Induction + pan",
+    stages: [
+      { title: "Heat", text: "Heat 2 tablespoons of oil in a large pan on medium-high heat.", image: f1, bg: "#F2C75C", ingredients: ["oil"] },
+      { title: "Sizzle", text: "Add 2 tablespoons of soy sauce, a teaspoon of chilli flakes, the onion, pepper and zucchini. Stir for 2-3 minutes.", image: f2, bg: "#D9573B", ingredients: ["soy-sauce", "chilli-flakes", "onion", "capsicum", "zucchini"] },
+      { title: "Garlic", text: "Add 3 minced garlic cloves and keep stirring for 1 minute.", image: f3, bg: "#E8DDB5", ingredients: ["garlic"] },
+      { title: "Broccoli", text: "Add the broccoli and stir for a couple of minutes, until the zucchini softens and the broccoli turns bright green.", image: f4, bg: "#7DB35A", ingredients: ["broccoli"] },
+      { title: "Serve", text: "Serve over cooked rice. Top with sesame seeds or chopped peanuts if you like.", image: f5, bg: "#F4E9C8", ingredients: ["rice", "peanuts"] },
     ],
   },
 ];
