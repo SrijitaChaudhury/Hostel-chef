@@ -279,4 +279,22 @@ export const substitutions = {
       { name: "Roti or paratha", how: "Roll the veg up inside it." },
     ],
   },
+    carrot: {
+    name: "Carrot",
+    icon: "🥕",
+    swaps: [
+      { name: "Beetroot", how: "Grate or slice it thin so it cooks fast." },
+      { name: "French beans", how: "Cut into short pieces." },
+      { name: "Skip it", how: "Add extra cabbage instead." },
+    ],
+  },
+  cabbage: {
+    name: "Cabbage",
+    icon: "🥬",
+    swaps: [
+      { name: "Spring onion", how: "Chop the greens and add them at the end." },
+      { name: "Cauliflower", how: "Cut small and cook a minute longer." },
+      { name: "Frozen peas", how: "Add straight from the pack." },
+    ],
+  },
 };

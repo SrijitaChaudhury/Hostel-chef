@@ -32,6 +32,11 @@ import f2 from "../assets/veggie-stir-fry/2.png";
 import f3 from "../assets/veggie-stir-fry/3.png";
 import f4 from "../assets/veggie-stir-fry/4.png";
 import f5 from "../assets/veggie-stir-fry/5.png";
+import r1 from "../assets/elevated-ramen/1.png";
+import r2 from "../assets/elevated-ramen/2.png";
+import r3 from "../assets/elevated-ramen/3.png";
+import r4 from "../assets/elevated-ramen/4.png";
+import r5 from "../assets/elevated-ramen/5.png";
 
 export const recipes = [
   {
@@ -127,6 +132,20 @@ equipment: "Just a bowl",
       { title: "Garlic", text: "Add 3 minced garlic cloves and keep stirring for 1 minute.", image: f3, bg: "#E8DDB5", ingredients: ["garlic"] },
       { title: "Broccoli", text: "Add the broccoli and stir for a couple of minutes, until the zucchini softens and the broccoli turns bright green.", image: f4, bg: "#7DB35A", ingredients: ["broccoli"] },
       { title: "Serve", text: "Serve over cooked rice. Top with sesame seeds or chopped peanuts if you like.", image: f5, bg: "#F4E9C8", ingredients: ["rice", "peanuts"] },
+    ],
+  },
+    {
+    id: "elevated-ramen",
+    name: "Elevated Ramen",
+    tagline: "Instant noodles, but make it fresh.",
+    time: "15 min",
+    equipment: "Induction + pan",
+    stages: [
+      { title: "Chop", text: "Slice a carrot, some cabbage and a capsicum into thin strips.", image: r1, bg: "#F2B880", ingredients: ["carrot", "cabbage", "capsicum"] },
+      { title: "Sizzle", text: "Heat a spoon of oil in a pan. Fry the carrot for 3-4 minutes, then add chopped garlic.", image: r2, bg: "#D9703A", ingredients: ["oil", "garlic"] },
+      { title: "Stir", text: "Add the cabbage and capsicum and stir for 2 minutes. Keep them a bit crunchy.", image: r3, bg: "#8DB36B" },
+      { title: "Noodles", text: "Cook the noodles as the packet says, in a separate pot or your kettle.", image: r4, bg: "#EBCB6B", ingredients: ["noodles"] },
+      { title: "Top it", text: "Pile the veggies on the noodles and eat while hot.", image: r5, bg: "#F6E3C0" },
     ],
   },
 ];
