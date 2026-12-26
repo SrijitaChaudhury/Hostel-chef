@@ -37,6 +37,11 @@ import r2 from "../assets/elevated-ramen/2.png";
 import r3 from "../assets/elevated-ramen/3.png";
 import r4 from "../assets/elevated-ramen/4.png";
 import r5 from "../assets/elevated-ramen/5.png";
+import e1 from "../assets/omelette/1.png";
+import e2 from "../assets/omelette/2.png";
+import e3 from "../assets/omelette/3.png";
+import e4 from "../assets/omelette/4.png";
+import e5 from "../assets/omelette/5.png";
 
 export const recipes = [
   {
@@ -146,6 +151,20 @@ equipment: "Just a bowl",
       { title: "Stir", text: "Add the cabbage and capsicum and stir for 2 minutes. Keep them a bit crunchy.", image: r3, bg: "#8DB36B" },
       { title: "Noodles", text: "Cook the noodles as the packet says, in a separate pot or your kettle.", image: r4, bg: "#EBCB6B", ingredients: ["noodles"] },
       { title: "Top it", text: "Pile the veggies on the noodles and eat while hot.", image: r5, bg: "#F6E3C0" },
+    ],
+  },
+    {
+    id: "omelette",
+    name: "Masala Omelette",
+    tagline: "Two eggs, one pan, ten minutes.",
+    time: "10 min",
+    equipment: "Induction + pan",
+    stages: [
+      { title: "Chop", text: "Finely chop an onion, a tomato, a green chilli and some coriander.", image: e1, bg: "#F1C27D", ingredients: ["onion", "tomato", "green-chilli", "coriander"] },
+      { title: "Whisk", text: "Crack 2 eggs into a bowl, add a pinch of salt and the chopped veg, then whisk well.", image: e2, bg: "#F6E27F", ingredients: ["eggs", "salt-pepper"] },
+      { title: "Pour", text: "Heat a spoon of oil in a pan on medium heat and pour in the mixture.", image: e3, bg: "#E8914F", ingredients: ["oil"] },
+      { title: "Flip", text: "Cook for 2-3 minutes until the edges turn golden, then flip and cook 2 minutes more.", image: e4, bg: "#C96F4A" },
+      { title: "Ready", text: "Slide it onto a plate and eat hot, with bread or roti.", image: e5, bg: "#F7E8C6" },
     ],
   },
 ];

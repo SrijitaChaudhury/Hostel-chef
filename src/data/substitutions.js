@@ -297,4 +297,13 @@ export const substitutions = {
       { name: "Frozen peas", how: "Add straight from the pack." },
     ],
   },
+    eggs: {
+    name: "Eggs",
+    icon: "🥚",
+    swaps: [
+      { name: "Besan (gram flour) batter", how: "Mix 4 spoons of besan with water into a pourable batter and cook the same way (a besan chilla)." },
+      { name: "Crumbled paneer", how: "Stir-fry with the same veg for a quick bhurji." },
+      { name: "Tofu, mashed", how: "Add a pinch of turmeric and salt, then scramble it." },
+    ],
+  },
 };
